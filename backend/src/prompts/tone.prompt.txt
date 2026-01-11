@@ -1,0 +1,13 @@
+Analyze the following message and determine the user's emotional tone.
+Message: "{{MESSAGE}}"
+
+Return ONLY one of the following labels:
+- neutral
+- happy
+- sad
+- frustrated
+- excited
+- curious
+- angry
+
+Do not provide any explanation. Just the label.
