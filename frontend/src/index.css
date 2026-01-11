@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-evaan: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-user: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+    font-family: var(--font-evaan);
+
+    line-height: 1.6;
+    font-weight: 400;
+
+    color-scheme: dark;
+    color: #F1F5F9;
+
+    background-color: #0E1117;
+
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply h-[100dvh] w-full overflow-hidden bg-[#0E1117];
+  }
+
+  ::selection {
+    @apply bg-[#7C83FD]/30 text-white;
+
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Inter', sans-serif;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-gray-800 rounded-full hover:bg-gray-700 transition-colors;
+  }
+}
